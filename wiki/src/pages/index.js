@@ -16,14 +16,21 @@ export default function Home() {
     tr: {
       title: "Software Developer • Entrepreneur",
       cvButton: "CV'm",
+      cvHref: "/cv/Efe_Ketanci_Ozgecmis.pdf",
       spotifyOpen: "Spotify uygulamasında aç",
     },
     en: {
       title: "Software Developer • Entrepreneur",
       cvButton: "My CV",
+      cvHref: "/cv/Efe_Ketanci_CV.pdf",
       spotifyOpen: "Open in Spotify app",
     },
   };
+
+  // GitHub profil fotoğrafı: GitHub'da değiştirildiğinde sitede de otomatik güncellenir.
+  // GitHub'a ulaşılamazsa yerel kopyaya düşer.
+  const avatarUrl = 'https://github.com/efeketket.png?size=400';
+  const avatarFallback = '/img/aboutme/avatar1.png';
 
   const c = content[lang];
   const AboutMd = lang === 'tr' ? <AboutContent /> : <AboutEngContent />;
@@ -69,16 +76,21 @@ export default function Home() {
               <div className={styles.avatarWrap}>
                 <div className={styles.avatarGlow} />
                 <img
-                  src="/img/aboutme/avatar1.png"
+                  src={avatarUrl}
                   alt="Efe Ketancı"
                   className={styles.avatar}
+                  onError={(e) => {
+                    if (!e.currentTarget.src.endsWith(avatarFallback)) {
+                      e.currentTarget.src = avatarFallback;
+                    }
+                  }}
                 />
               </div>
               <h1 className={styles.name}>Efe Ketancı</h1>
               <p className={styles.titleText}>{c.title}</p>
               <div className={styles.socialRow}>
                 {/* CV */}
-                <a href="/Efe_Ketanci_Resume.pdf" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} title={c.cvButton}>
+                <a href={c.cvHref} target="_blank" rel="noopener noreferrer" className={styles.socialBtn} title={c.cvButton}>
                   <svg xmlns="http://www.w3.org/2000/svg" className={styles.socialIcon} viewBox="0 0 24 24" fill="currentColor">
                     <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM6 20V4h5v7h7v9H6zm2-5h8v1.5H8V15zm0-3h8v1.5H8V12zm0-3h5v1.5H8V9z"/>
                   </svg>

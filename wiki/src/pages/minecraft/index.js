@@ -6,6 +6,7 @@ import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import DatapackCarousel from '@site/src/components/DatapackCarousel';
 import HeroSlider from '@site/src/components/HeroSlider';
+import { GITHUB_ORG_REPOS_URL } from '@site/src/data/minecraftProjects.mjs';
 
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
@@ -28,7 +29,7 @@ function MinecraftHeader() {
           </Link>
           <Link
             className="button button--info button--lg"
-            href="https://github.com/Ketket-s-Datapacks/ketketdatapacks">
+            href={GITHUB_ORG_REPOS_URL}>
             💻 Source Code
           </Link>
         </div>

@@ -79,7 +79,11 @@ const config = {
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: [
+            './src/css/custom.css',
+            // Wiki sol menü ikonları — scripts/sync-wiki.mjs üretir
+            './src/css/wiki-icons.generated.css',
+          ],
         },
       }),
     ],

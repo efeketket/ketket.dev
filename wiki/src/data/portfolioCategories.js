@@ -10,7 +10,7 @@ export const PORTFOLIO_CATEGORIES = [
     id: 'minecraft',
     title: 'Minecraft Projects',
     description:
-      'Explore my collection of Minecraft projects, joined by over 500,000 players worldwide, featuring detailed documentation and open-source code.',
+      'Explore my collection of Minecraft projects with 1M+ downloads worldwide, featuring detailed documentation and open-source code.',
     coverImage: '/img/hero/b6.png',
     to: '/minecraft',
   },
@@ -27,6 +27,17 @@ export const PORTFOLIO_CATEGORIES = [
     description: 'A modern web platform built for digital order-taking and restaurant operations management.',
     coverImage: '/img/cepteadisyon1.png',
     href: 'https://www.cepteadisyon.com/',
+  },
+  {
+    id: 'turkish-legal-skills',
+    title: 'Turkish Legal Skills',
+    description:
+      'Open-source Agent Skills for Turkish legal research and KVKK compliance reviews, built for AI coding agents like Claude Code, Codex and Cursor.',
+    coverImage: 'https://opengraph.githubassets.com/1/efeketket/Turkish-Legal-Skills',
+    href: 'https://github.com/efeketket/Turkish-Legal-Skills',
+    collaborators: [
+      { name: 'Kübra Işık', href: 'https://www.linkedin.com/in/k%C3%BCbra-i%C5%9F%C4%B1k-69b923346/' },
+    ],
   },
   {
     id: 'npm-package-archive',

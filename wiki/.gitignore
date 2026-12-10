@@ -18,3 +18,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Wiki: derleme öncesinde Modrinth'ten üretilir (scripts/sync-wiki.mjs)
+/docs/*/index.md
+/docs/*/_category_.json
+/src/css/wiki-icons.generated.css

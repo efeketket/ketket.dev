@@ -1,0 +1,55 @@
+# Netlify yönlendirmeleri: eski wiki adresleri -> proje adresleri (2026-12 yeniden yapılanması).
+# İlk eşleşen kural uygulanır; özel kurallar genel kurallardan önce gelmeli.
+
+/minecraft/wiki/datapack1/intro  /minecraft/wiki/furnicraft/  301
+/minecraft/wiki/datapack1/*  /minecraft/wiki/furnicraft/:splat  301
+/minecraft/wiki/datapack2/intro  /minecraft/wiki/player-shops/  301
+/minecraft/wiki/datapack2/*  /minecraft/wiki/player-shops/:splat  301
+/minecraft/wiki/datapack3/intro  /minecraft/wiki/graves/  301
+/minecraft/wiki/datapack3/*  /minecraft/wiki/graves/:splat  301
+/minecraft/wiki/datapack4/intro  /minecraft/wiki/easy-coords/  301
+/minecraft/wiki/datapack4/*  /minecraft/wiki/easy-coords/:splat  301
+/minecraft/wiki/datapack5/intro  /minecraft/wiki/quick-shulker-boxes/  301
+/minecraft/wiki/datapack5/*  /minecraft/wiki/quick-shulker-boxes/:splat  301
+/minecraft/wiki/datapack6/intro  /minecraft/wiki/better-hanging-signs/  301
+/minecraft/wiki/datapack6/*  /minecraft/wiki/better-hanging-signs/:splat  301
+/minecraft/wiki/datapack7/intro  /minecraft/wiki/stackraft/  301
+/minecraft/wiki/datapack7/*  /minecraft/wiki/stackraft/:splat  301
+/minecraft/wiki/datapack8/intro  /minecraft/wiki/totem-refill/  301
+/minecraft/wiki/datapack8/*  /minecraft/wiki/totem-refill/:splat  301
+/minecraft/wiki/datapack9/intro  /minecraft/wiki/better-cauldrons/  301
+/minecraft/wiki/datapack9/*  /minecraft/wiki/better-cauldrons/:splat  301
+/minecraft/wiki/datapack10/intro  /minecraft/wiki/mannequins/  301
+/minecraft/wiki/datapack10/*  /minecraft/wiki/mannequins/:splat  301
+/minecraft/wiki/datapack11/intro  /minecraft/wiki/silk-fortune-switch/  301
+/minecraft/wiki/datapack11/*  /minecraft/wiki/silk-fortune-switch/:splat  301
+/minecraft/wiki/datapack12/intro  /minecraft/wiki/display-cases/  301
+/minecraft/wiki/datapack12/*  /minecraft/wiki/display-cases/:splat  301
+
+/minecraft/wiki/category/-furnicraft  /minecraft/wiki/furnicraft/  301
+/docs/category/-furnicraft  /minecraft/wiki/furnicraft/  301
+/minecraft/wiki/category/player-shops  /minecraft/wiki/player-shops/  301
+/docs/category/player-shops  /minecraft/wiki/player-shops/  301
+/minecraft/wiki/category/-graves  /minecraft/wiki/graves/  301
+/docs/category/-graves  /minecraft/wiki/graves/  301
+/minecraft/wiki/category/-easy-coordinates  /minecraft/wiki/easy-coords/  301
+/docs/category/-easy-coordinates  /minecraft/wiki/easy-coords/  301
+/minecraft/wiki/category/%EF%B8%8F-quick-shulker-boxes  /minecraft/wiki/quick-shulker-boxes/  301
+/docs/category/%EF%B8%8F-quick-shulker-boxes  /minecraft/wiki/quick-shulker-boxes/  301
+/minecraft/wiki/category/%EF%B8%8F-better-hanging-signs  /minecraft/wiki/better-hanging-signs/  301
+/docs/category/%EF%B8%8F-better-hanging-signs  /minecraft/wiki/better-hanging-signs/  301
+/minecraft/wiki/category/-stackraft  /minecraft/wiki/stackraft/  301
+/docs/category/-stackraft  /minecraft/wiki/stackraft/  301
+/minecraft/wiki/category/-quick-undyingrefill  /minecraft/wiki/totem-refill/  301
+/docs/category/-quick-undyingrefill  /minecraft/wiki/totem-refill/  301
+/minecraft/wiki/category/-better-cauldrons  /minecraft/wiki/better-cauldrons/  301
+/docs/category/-better-cauldrons  /minecraft/wiki/better-cauldrons/  301
+/minecraft/wiki/category/-mannequins  /minecraft/wiki/mannequins/  301
+/docs/category/-mannequins  /minecraft/wiki/mannequins/  301
+/minecraft/wiki/category/%EF%B8%8F-quick-silk--fortune  /minecraft/wiki/silk-fortune-switch/  301
+/docs/category/%EF%B8%8F-quick-silk--fortune  /minecraft/wiki/silk-fortune-switch/  301
+/minecraft/wiki/category/display-cases  /minecraft/wiki/display-cases/  301
+/docs/category/display-cases  /minecraft/wiki/display-cases/  301
+
+/minecraft/wiki/category/*  /minecraft/wiki/intro  301
+/docs/*  /minecraft/wiki/intro  301

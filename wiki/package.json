@@ -20,7 +20,10 @@
   ],
   "scripts": {
     "docusaurus": "docusaurus",
+    "sync-wiki": "node scripts/sync-wiki.mjs",
+    "prestart": "npm run sync-wiki",
     "start": "docusaurus start",
+    "prebuild": "npm run sync-wiki",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",

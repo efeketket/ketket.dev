@@ -1,5 +1,6 @@
 import clsx from 'clsx';
 import Heading from '@theme/Heading';
+import { OTHER_PLATFORM_DOWNLOADS } from '@site/src/data/minecraftProjects.mjs';
 import styles from './styles.module.css';
 
 const FeatureList = [
@@ -68,8 +69,12 @@ function formatDownloads(n) {
 }
 
 export default function HomepageFeatures({ stats }) {
+  // Toplam = Modrinth (canlı) + CurseForge (canlı) + diğer platformlar (sabit)
+  const totalDownloads = stats
+    ? stats.modrinthDownloads + stats.curseforgeDownloads + OTHER_PLATFORM_DOWNLOADS
+    : 0;
   const subtitle = stats
-    ? `Discover our collection of ${stats.projectCount} high-quality Minecraft datapacks with over ${formatDownloads(stats.totalDownloads)} total downloads`
+    ? `Discover our collection of ${stats.projectCount} high-quality Minecraft datapacks with over ${formatDownloads(totalDownloads)} total downloads across Modrinth, CurseForge and more.`
     : 'Discover our collection of high-quality Minecraft datapacks and mods.';
 
   return (
