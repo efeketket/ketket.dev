@@ -5,8 +5,6 @@ authors: [ketket]
 tags: [datapack, minecraft, general]
 ---
 
-# What is a Datapack?
-
 A Minecraft datapack is a collection of files used to customize the game content. Datapacks can include:
 
 ## What Can a Datapack Contain?

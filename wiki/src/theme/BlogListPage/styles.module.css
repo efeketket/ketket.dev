@@ -1,0 +1,262 @@
+/* ---------- Başlık alanı ---------- */
+.hero {
+  padding: 4rem 0 2.5rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  background:
+    radial-gradient(60rem 20rem at 10% -20%, rgba(46, 235, 148, 0.12), transparent 70%),
+    var(--ifm-background-color);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.heroSubtitle {
+  max-width: 40rem;
+  font-size: 1.1rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0;
+}
+
+/* ---------- İki sütun ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: 2.5rem;
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-content: start;
+}
+
+.posts > nav {
+  grid-column: 1 / -1;
+}
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1.5rem);
+  align-self: start;
+}
+
+@media (max-width: 996px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aside {
+    position: static;
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .posts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Yazı kartı ---------- */
+.postCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 1rem;
+  background: var(--ifm-card-background-color);
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-3px);
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.35);
+}
+
+.postCard:focus-within {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.featured {
+  grid-column: 1 / -1;
+}
+
+.featured.hasImage {
+  flex-direction: row;
+}
+
+.featured .postTitle {
+  font-size: 1.6rem;
+}
+
+.postImage {
+  aspect-ratio: 16 / 9;
+  background: var(--ifm-color-emphasis-100);
+  overflow: hidden;
+}
+
+.featured.hasImage .postImage {
+  flex: 0 0 45%;
+  aspect-ratio: auto;
+}
+
+.postImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.postBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.4rem 1.5rem 1.5rem;
+  flex: 1;
+}
+
+.postMeta {
+  display: flex;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.postTitle {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Başlık linki tüm kartı kaplar; etiket linkleri üstte kalır */
+.postLink {
+  color: var(--ifm-heading-color);
+}
+
+.postLink::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.postLink:hover {
+  text-decoration: none;
+  color: var(--ifm-heading-color);
+}
+
+.postLink:focus-visible {
+  outline: none;
+}
+
+.postCard:hover .postLink {
+  color: var(--ifm-color-primary);
+}
+
+.postDescription {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  color: var(--ifm-color-emphasis-600);
+}
+
+@media (max-width: 640px) {
+  .featured.hasImage {
+    flex-direction: column;
+  }
+
+  .featured .postTitle {
+    font-size: 1.35rem;
+  }
+}
+
+/* ---------- Etiketler ---------- */
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: auto 0 0;
+  padding: 0.4rem 0 0;
+}
+
+.tag {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-emphasis-800);
+  transition: background 0.2s, color 0.2s;
+}
+
+.tag:hover {
+  text-decoration: none;
+  background: var(--ifm-color-primary);
+  color: var(--ifm-color-primary-contrast-foreground, #0b1f14);
+}
+
+.tagCount {
+  font-weight: 500;
+  opacity: 0.65;
+}
+
+/* ---------- Yan sütun ---------- */
+.sideBlock {
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 1rem;
+  background: var(--ifm-card-background-color);
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.sideTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 0.75rem;
+}
+
+.sideLinks {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}

@@ -5,8 +5,6 @@ authors: [ketket]
 tags: [installation, datapack, minecraft]
 ---
 
-# How to Install a Datapack?
-
 Installing a datapack is quite simple. Here is a step-by-step guide:
 
 ## Required Files

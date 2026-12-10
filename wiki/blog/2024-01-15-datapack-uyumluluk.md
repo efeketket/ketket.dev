@@ -5,8 +5,6 @@ authors: [ketket]
 tags: [compatibility, version, minecraft, datapack]
 ---
 
-# Datapack Compatibility Guide
-
 Compatibility between different Minecraft versions is an important topic for datapacks.
 
 ## Minecraft Versions

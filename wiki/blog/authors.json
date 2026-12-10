@@ -1,0 +1,16 @@
+{
+  "ketket": {
+    "name": "Efe Ketancı",
+    "title": "Software Developer • Entrepreneur",
+    "description": "Istanbul-based software developer and entrepreneur studying Mathematics & Computer Science. I build products under CepteSoft, and my Minecraft projects have reached 1M+ downloads.",
+    "image_url": "https://github.com/efeketket.png?size=400",
+    "url": "https://ketket.dev",
+    "page": true,
+    "socials": {
+      "github": "https://github.com/efeketket",
+      "linkedin": "https://www.linkedin.com/in/efeketket/",
+      "instagram": "https://instagram.com/efeketket",
+      "discord": "https://discord.com/users/324325674678485002"
+    }
+  }
+}

@@ -5,8 +5,6 @@ authors: [ketket]
 tags: [issue, error, datapack, solution]
 ---
 
-# Datapack Issues & Solutions
-
 Here are common issues you may encounter when using datapacks and how to solve them:
 
 ## Common Issues

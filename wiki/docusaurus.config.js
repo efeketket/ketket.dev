@@ -61,22 +61,26 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/efeketket/ketket.dev/tree/main/',
+            'https://github.com/efeketket/ketket.dev/tree/master/wiki/',
         },
         blog: {
+          blogTitle: 'Notes & Guides',
+          blogDescription:
+            'Datapack guides, development notes and lessons from building products — by Efe Ketancı.',
+          // Tek profil kaynağı: ana sayfa ve yazar kartı da bu dosyayı okur
+          authorsMapPath: 'authors.json',
+          postsPerPage: 9,
+          blogSidebarTitle: 'Recent posts',
+          blogSidebarCount: 5,
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/efeketket/ketket.dev/tree/main/',
-          // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
+          // Liste sayfası kart gösteriyor, yazı içeriği değil: kesme işaretine gerek yok
+          onUntruncatedBlogPosts: 'ignore',
         },
         theme: {
           customCss: [
@@ -136,7 +140,7 @@ const config = {
             title: 'Find me',
             items: [
               { label: 'GitHub', href: 'https://github.com/efeketket' },
-              { label: 'LinkedIn', href: 'https://www.linkedin.com/in/efe-ketancı-193902248/' },
+              { label: 'LinkedIn', href: 'https://www.linkedin.com/in/efeketket/' },
               { label: 'Modrinth', href: 'https://modrinth.com/user/efeketket' },
               { label: 'Instagram', href: 'https://instagram.com/efeketket' },
             ],

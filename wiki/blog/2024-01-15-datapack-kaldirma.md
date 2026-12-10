@@ -5,8 +5,6 @@ authors: [ketket]
 tags: [removal, datapack, minecraft]
 ---
 
-# How to Remove a Datapack?
-
 Here is a step-by-step guide to safely remove a datapack:
 
 ## Safe Removal Method
