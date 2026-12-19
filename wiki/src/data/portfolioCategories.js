@@ -35,9 +35,6 @@ export const PORTFOLIO_CATEGORIES = [
       'Open-source Agent Skills for Turkish legal research and KVKK compliance reviews, built for AI coding agents like Claude Code, Codex and Cursor.',
     coverImage: 'https://opengraph.githubassets.com/1/efeketket/Turkish-Legal-Skills',
     href: 'https://github.com/efeketket/Turkish-Legal-Skills',
-    collaborators: [
-      { name: 'Kübra Işık', href: 'https://www.linkedin.com/in/k%C3%BCbra-i%C5%9F%C4%B1k-69b923346/' },
-    ],
   },
   {
     id: 'npm-package-archive',
