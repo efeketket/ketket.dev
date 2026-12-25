@@ -7,32 +7,45 @@ import styles from './styles.module.css';
 
 const FALLBACK_AVATAR = '/img/aboutme/avatar1.png';
 
+export function Avatar({src, alt = '', className}) {
+  return (
+    <img
+      src={src || FALLBACK_AVATAR}
+      alt={alt}
+      referrerPolicy="no-referrer"
+      className={className}
+      onError={event => {
+        const image = event.currentTarget;
+        if (!image.src.endsWith(FALLBACK_AVATAR)) image.src = FALLBACK_AVATAR;
+      }}
+    />
+  );
+}
+
 /**
  * Yazar kartı — veri tek kaynaktan: blog/authors.json (ana sayfa profili de aynı dosyayı okur).
  * variant="full": blog liste sayfasının yan sütunu; variant="compact": yazı sonu.
  */
-export default function AuthorCard({ authorKey = 'ketket', variant = 'full' }) {
+export default function AuthorCard({ authorKey = 'ketket', variant = 'full', lang = 'en' }) {
   const author = authors[authorKey];
   if (!author) return null;
+  const tr = lang === 'tr';
+  const profile = tr && authorKey === 'ketket' ? {
+    title: 'Yazılım Geliştirici • Girişimci',
+    description: "İstanbul’da Matematik ve Bilgisayar Bilimleri okuyorum. CepteSoft çatısı altında ürünler geliştiriyorum. Minecraft projelerim bir milyondan fazla indirildi.",
+  } : author;
   const socials = Object.entries(author.socials || {}).filter(([name]) => SOCIAL_LABELS[name]);
 
   return (
     <aside className={clsx(styles.card, styles[variant])}>
-      <img
-        src={author.image_url}
-        alt={author.name}
-        className={styles.avatar}
-        onError={(e) => {
-          if (!e.currentTarget.src.endsWith(FALLBACK_AVATAR)) e.currentTarget.src = FALLBACK_AVATAR;
-        }}
-      />
+      <Avatar src={author.image_url} alt={author.name} className={styles.avatar} />
       <div className={styles.body}>
-        {variant === 'compact' && <span className={styles.eyebrow}>Written by</span>}
+        {variant === 'compact' && <span className={styles.eyebrow}>{tr ? 'Yazar' : 'Written by'}</span>}
         <Link to={author.url || '/'} className={styles.name}>
           {author.name}
         </Link>
-        <span className={styles.title}>{author.title}</span>
-        {author.description && <p className={styles.description}>{author.description}</p>}
+        <span className={styles.title}>{profile.title}</span>
+        {profile.description && <p className={styles.description}>{profile.description}</p>}
         {socials.length > 0 && (
           <div className={styles.socials}>
             {socials.map(([name, href]) => (

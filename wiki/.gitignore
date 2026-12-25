@@ -23,3 +23,8 @@ yarn-error.log*
 /docs/*/index.md
 /docs/*/_category_.json
 /src/css/wiki-icons.generated.css
+
+# Local Obsidian vault and temporary previews. Only blog/published is shared.
+/blog/blog-yazılarım/
+/blog/preview/
+/.docusaurus-preview/

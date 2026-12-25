@@ -1,5 +1,7 @@
 # Website
 
+Blog yazmak, yerel önizlemeyi açmak ve yayınlamak için [Obsidian ile blog yönetimi](BLOG.md) rehberine bak.
+
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
 ## Installation

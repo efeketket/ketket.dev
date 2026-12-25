@@ -5,6 +5,9 @@
 // See: https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
+import {blogDirectory, processBlogPosts} from './scripts/blog-editions.cjs';
+
+const preview = process.env.NODE_ENV === 'development' && process.env.BLOG_PREVIEW === '1';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -42,7 +45,7 @@ const config = {
   },
 
   // Google AdSense script
-  scripts: [
+  scripts: preview ? [] : [
     {
       src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9510503271005373',
       async: true,
@@ -50,6 +53,7 @@ const config = {
     },
   ],
 
+  plugins: [blogDirectory],
   presets: [
     [
       'classic',
@@ -66,18 +70,20 @@ const config = {
         blog: {
           blogTitle: 'Notes & Guides',
           blogDescription:
-            'Datapack guides, development notes and lessons from building products — by Efe Ketancı.',
+            'I share stories from my journal, notes on software development, and what I’ve learned from building products.',
+          // Never let the default recursive glob pick up the private vault.
+          include: ['*.{md,mdx}', 'published/*/index.md', ...(preview ? ['preview/*/index.md'] : [])],
           // Tek profil kaynağı: ana sayfa ve yazar kartı da bu dosyayı okur
           authorsMapPath: 'authors.json',
-          postsPerPage: 9,
-          blogSidebarTitle: 'Recent posts',
-          blogSidebarCount: 5,
+          postsPerPage: 'ALL',
+          blogSidebarCount: 0,
+          processBlogPosts,
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          onInlineTags: 'warn',
+          onInlineTags: 'ignore',
           onInlineAuthors: 'warn',
           // Liste sayfası kart gösteriyor, yazı içeriği değil: kesme işaretine gerek yok
           onUntruncatedBlogPosts: 'ignore',
