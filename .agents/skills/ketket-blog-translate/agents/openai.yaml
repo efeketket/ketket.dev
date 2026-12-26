@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ketket Blog Çevirisi"
+  short_description: "Türkçe blog yazısından İngilizce taslak hazırla"
+  default_prompt: "$ketket-blog-translate ile son blog yazımı İngilizceye hazırla."
