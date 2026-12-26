@@ -15,7 +15,7 @@ const preview = process.env.NODE_ENV === 'development' && process.env.BLOG_PREVI
 const config = {
   title: "Ketket's Developments",
   tagline: "Welcome to wonderful world of Ketket's Creations.",
-  favicon: 'img/playerhead.png',
+  favicon: 'img/profile-icon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
